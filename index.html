@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kim Tyagi | IT Support and Networking</title>
+<meta name="description" content="Portfolio of Kim Tyagi: IT support technician with a Diploma of IT, Cisco CCNA and hands-on Windows Server, networking and AWS lab projects.">
+<style>
+:root{--bg:#0b1623;--panel:#112236;--line:#223a55;--ink:#e6edf3;--muted:#9fb3c8;--a:#6fa8ff;--b:#4fd1bf;--mono:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background-color:var(--bg);background-image:radial-gradient(circle at 12% 0%,rgba(111,168,255,.22),transparent 45%),radial-gradient(circle at 92% 18%,rgba(79,209,191,.14),transparent 40%),linear-gradient(rgba(111,168,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(111,168,255,.07) 1px,transparent 1px);background-size:auto,auto,44px 44px,44px 44px;background-attachment:fixed;color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--a)}a:focus-visible,button:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.w{max-width:1000px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:#0b1623ee;border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.brand{font-family:var(--mono);color:var(--b);font-weight:700;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-size:.95rem}nav a:hover{color:var(--a)}
+section{padding:48px 0 4px}
+.p{font-family:var(--mono);color:var(--b);margin:0 0 14px;font-size:.95rem}
+.p::before{content:"kim@it-support:~$ ";color:var(--muted)}
+h1{font-size:clamp(2.4rem,7vw,3.8rem);line-height:1.05;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:1.5rem;margin:0 0 14px}h3{font-size:1.1rem;margin:0 0 6px}
+.tag{color:var(--a);font-weight:600;font-size:1.15rem;margin:0 0 12px}
+.lead{color:var(--muted);max-width:44em}
+.hl{list-style:none;padding:0;margin:16px 0;font-family:var(--mono);font-size:.93rem}
+.hl li::before{content:"\25B8 ";color:var(--b)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn{padding:10px 18px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--a);color:var(--a)}
+.btn.m{background:var(--a);color:#0b1623}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat,.box,.proj{background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.stat{padding:16px;text-align:center}.stat b{display:block;font:700 1.9rem var(--mono);color:var(--b)}.stat span{color:var(--muted);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.box{padding:16px 18px}.box ul{margin:6px 0 0;padding-left:18px;color:var(--muted)}
+.about p{max-width:68ch;margin:0 0 14px}
+.f{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.f button{font:600 .9rem var(--mono);background:none;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:6px 14px;cursor:pointer}
+.f button[aria-pressed=true]{background:var(--a);color:#0b1623;border-color:var(--a)}
+.proj{padding:18px 20px;margin-bottom:16px;border-left:4px solid var(--a)}
+.proj[hidden]{display:none}
+.st{float:right;font:700 .8rem var(--mono);color:var(--b);border:1px solid var(--b);border-radius:4px;padding:1px 8px}
+.proj ul{margin:6px 0 10px;padding-left:18px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0 !important;list-style:none;margin:0 !important}
+.tags li{background:#1b3350;color:var(--a);border-radius:5px;padding:2px 10px;font-size:.85rem;font-weight:600}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:14px}
+figure{margin:0}figure img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
+figcaption{color:var(--muted);font-size:.85rem;margin-top:4px}
+.ic{font:700 .8rem var(--mono);background:#1b3350;color:var(--b);border-radius:4px;padding:1px 8px;margin-right:8px;vertical-align:middle}
+details{margin-top:12px}summary{cursor:pointer;color:var(--a);font-weight:600}summary:hover{text-decoration:underline}
+.shot{border:2px dashed var(--line);border-radius:8px;padding:12px;color:var(--muted);font-size:.9rem;margin-top:12px}
+.j{list-style:none;padding:0;margin:0 0 18px;font-family:var(--mono);font-size:.92rem;columns:2 280px}
+.j li{padding:3px 0}.j .d::before{content:"\2713  ";color:var(--b)}.j .n::before{content:"\25CF  ";color:var(--a)}.j .o::before{content:"\25CB  ";color:var(--muted)}
+footer{margin-top:48px;border-top:1px solid var(--line);padding:22px 0 36px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav aria-label="Main"><div class="w">
+  <span class="brand">kim@it-support:~$</span>
+  <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a><a href="Kim-Tyagi-Resume-2026.pdf">Resume (PDF)</a>
+</div></nav>
+<main class="w">
+  <header style="padding-top:48px">
+    <p class="p">whoami</p>
+    <h1>Kim Tyagi</h1>
+    <p class="tag">IT Support Technician | Networking and Infrastructure</p>
+    <p class="lead">IT support technician on the Gold Coast and in Brisbane with a Diploma of IT (TAFE Queensland), Cisco CCNA certification and a year of site-based support experience. I troubleshoot desktops, laptops, printers and Wi-Fi, manage tickets in ServiceNow, and explain technical issues clearly.</p>
+    <ul class="hl"><li>Diploma of Information Technology, TAFE Queensland</li><li>Cisco Certified Network Associate (CCNA)</li><li>Windows Server 2022, Active Directory, DNS and DHCP</li><li>Site-to-site VPN, OSPF routing and AWS CloudFormation</li></ul>
+    <div class="btns"><a class="btn m" href="#projects">View projects</a><a class="btn" href="Kim-Tyagi-Resume-2026.pdf">Download my resume</a><a class="btn" href="#contact">Contact me</a></div>
+  </header>
+
+  <section><p class="p">portfolio-summary</p>
+    <div class="stats">
+      <div class="stat"><b>6</b><span>Documented projects</span></div>
+      <div class="stat"><b>2</b><span>Lab sites linked by VPN</span></div>
+      <div class="stat"><b>CCNA</b><span>Cisco certified</span></div>
+      <div class="stat"><b>2026</b><span>Diploma completed</span></div>
+    </div>
+  </section>
+
+  <section id="about" class="about"><p class="p">cat about.md</p><h2>About me</h2>
+    <p>I started my career in banking in New Delhi, India, as a Deputy Manager at Citi Bank (Axis Bank). I managed daily branch operations, worked with clients, vendors and partners, and followed strict compliance requirements. That role taught me accuracy, professionalism and how to stay calm while solving problems for people.</p>
+    <p>I then began a new chapter in IT support. I completed a Diploma of Information Technology in Advanced Networking and Cloud Engineering at TAFE Queensland and earned my Cisco CCNA. I worked in IT support and administration at Nurich on the Gold Coast, and completed an IT internship at a school in Southport. In both roles I troubleshot desktops, laptops, printers and Wi-Fi, set up devices for new starters, and kept ServiceNow tickets accurate.</p>
+    <p>I now volunteer as a peer mentor at TAFE Queensland, helping classmates with subnetting and networking topics. I'm looking for an IT support or End Device Services role on the Gold Coast or in Brisbane.</p>
+  </section>
+
+  <section id="skills"><p class="p">cat skills.txt</p><h2>Skills</h2>
+    <div class="grid">
+      <div class="box"><h3>Support</h3><ul><li>Level 1/2 troubleshooting</li><li>ServiceNow tickets and escalation</li><li>Desktops, laptops, printers, mobile devices</li></ul></div>
+      <div class="box"><h3>Windows Server</h3><ul><li>Active Directory, DNS, DHCP</li><li>Group Policy, DFS, FSRM, WSUS</li><li>Hyper-V labs</li></ul></div>
+      <div class="box"><h3>Networking</h3><ul><li>VLANs, subnetting, VLSM</li><li>OSPF, NAT, ACLs, GRE</li><li>Site-to-site VPN with pfSense and WireGuard</li></ul></div>
+      <div class="box"><h3>Linux and services</h3><ul><li>Ubuntu and Debian servers</li><li>iRedMail, Mattermost, Jitsi</li><li>FreePBX VoIP</li></ul></div>
+      <div class="box"><h3>Cloud</h3><ul><li>AWS IAM, VPC, EC2, RDS</li><li>Secrets Manager</li><li>Infrastructure as code with CloudFormation</li></ul></div>
+      <div class="box"><h3>Certifications</h3><ul><li>Cisco Certified Network Associate (CCNA)</li><li>Cisco Networking Basics</li><li>Python, Cisco Networking Academy</li></ul></div>
+    </div>
+  </section>
+
+  <section id="projects"><p class="p">ls projects/</p><h2>Projects</h2>
+    <div class="f" role="group" aria-label="Filter projects">
+      <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="cloud">Cloud</button><button aria-pressed="false" data-f="servers">Servers</button><button aria-pressed="false" data-f="net">Networking</button><button aria-pressed="false" data-f="comm">Communication</button>
+    </div>
+
+    <article class="proj" data-c="cloud"><span class="st">Completed</span>
+      <span class="ic">AWS</span><h3>Automated AWS deployment with CloudFormation</h3>
+      <p>Combined and deployed one CloudFormation template that builds a full web application stack on AWS for a case-study cupcake store.</p>
+      <ul class="tags"><li>CloudFormation</li><li>VPC</li><li>RDS MySQL</li><li>EC2</li><li>Secrets Manager</li></ul>
+      <details><summary>View project details &rarr;</summary>
+      <ul><li>Built a VPC with a public subnet, two private subnets, an internet gateway and route tables.</li><li>Added security groups so only the web server can reach the database on port 3306.</li><li>Launched an RDS MySQL database and an EC2 web server that installs and starts the site itself.</li><li>Stored the database login in AWS Secrets Manager, so no password is written in the server script.</li></ul>
+      
+      </details>
+    </article>
+
+    <article class="proj" data-c="net"><span class="st">Completed</span>
+      <span class="ic">NET</span><h3>Site-to-site VPN between two offices</h3>
+      <p>Built a Brisbane and Cairns network using two pfSense firewalls on Hyper-V, joined by a WireGuard tunnel.</p>
+      <ul class="tags"><li>pfSense</li><li>WireGuard</li><li>Hyper-V</li><li>Troubleshooting</li></ul>
+      <details><summary>View project details &rarr;</summary>
+      <ul><li>Found and fixed a LAN address clash, because both sites used the same subnet.</li><li>Fixed a dropped tunnel by updating the peer endpoint after a WAN address changed.</li><li>Confirmed both sites could reach each other end to end.</li></ul>
+      
+      </details>
+    </article>
+
+    <article class="proj" data-c="servers"><span class="st">Completed</span>
+      <span class="ic">SRV</span><h3>Active Directory across two sites</h3>
+      <p>Built a domain (KimDC.com) with a domain controller in each city, plus file servers and update management.</p>
+      <ul class="tags"><li>Windows Server 2022</li><li>Active Directory</li><li>DFS</li><li>GPO</li><li>WSUS</li></ul>
+      <details open><summary>View project details &rarr;</summary>
+      <ul><li>Set up AD sites, subnets and DHCP scopes, and tested replication.</li><li>Configured DFS namespace and replication, FSRM quotas and file screening.</li><li>Deployed a wallpaper Group Policy, a WSUS server and an FTP server.</li><li>Joined a Windows 10 workstation to the domain and verified it.</li></ul>
+      <div class="shots">
+        <figure><img src="server-manager-roles.jpg" alt="Server Manager dashboard showing AD DS, DHCP, DNS, File and Storage, Hyper-V, IIS and WSUS roles" loading="lazy"><figcaption>Server Manager with the roles installed</figcaption></figure>
+        <figure><img src="domain-controller-cairns.jpg" alt="Cairns domain controller joined to KimDC.com on Windows Server 2022" loading="lazy"><figcaption>Cairns domain controller on KimDC.com</figcaption></figure>
+        <figure><img src="workstation-domain-join.jpg" alt="Windows 10 workstation command prompt showing the domain KimDC.com" loading="lazy"><figcaption>Workstation joined to the domain</figcaption></figure>
+      </div>
+    
+      </details>
+    </article>
+
+    <article class="proj" data-c="comm"><span class="st">Completed</span>
+      <span class="ic">COM</span><h3>VoIP phone system across the VPN</h3>
+      <p>Built two call managers on Debian 12 with FreePBX 17, one for each site.</p>
+      <ul class="tags"><li>FreePBX</li><li>SIP</li><li>Debian</li><li>Zoiper</li></ul>
+      <details><summary>View project details &rarr;</summary>
+      <ul><li>Created extensions and SIP trunks so calls route between Brisbane and Cairns.</li><li>Tested calls in both directions with softphones.</li></ul>
+      
+      </details>
+    </article>
+
+    <article class="proj" data-c="net"><span class="st">Completed</span>
+      <span class="ic">NET</span><h3>Packet Tracer network designs</h3>
+      <p>Designed, built and fixed multi-router networks.</p>
+      <ul class="tags"><li>Cisco Packet Tracer</li><li>OSPF</li><li>VLANs</li><li>NAT</li><li>ACL</li><li>GRE</li></ul>
+      <details><summary>View project details &rarr;</summary>
+      <ul><li>Fixed two configuration bugs that isolated an area in a three-area OSPF network of seven routers.</li><li>Built a business network with VLANs, VLSM, PPP with CHAP, ACLs, DHCP and NAT.</li><li>Added a GRE tunnel for a remote teleworker and troubleshot inter-VLAN routing.</li></ul>
+      
+      </details>
+    </article>
+
+    <article class="proj" data-c="comm"><span class="st">Completed</span>
+      <span class="ic">COM</span><h3>Email, chat and video meetings</h3>
+      <p>Deployed communication services for a fictional travel agency and tested them from the client side.</p>
+      <ul class="tags"><li>Ubuntu Server</li><li>iRedMail</li><li>Mattermost</li><li>Jitsi</li></ul>
+      <details><summary>View project details &rarr;</summary>
+      <ul><li>Installed iRedMail on Ubuntu and Mattermost with a PostgreSQL database.</li><li>Set up Jitsi Meet so users at the other site could join over the tunnel.</li><li>Wrote an implementation plan and test plan using my own screenshots.</li></ul>
+      
+      </details>
+    </article>
+  </section>
+
+  <section id="journey"><p class="p">cat learning_journey.log</p><h2>Learning journey</h2>
+    <ul class="j">
+      <li class="d">Windows Server domain</li><li class="d">Active Directory, DNS and DHCP</li><li class="d">Hyper-V virtual labs</li><li class="d">pfSense and WireGuard VPN</li>
+      <li class="d">OSPF, VLANs, NAT and GRE</li><li class="d">VoIP with FreePBX</li><li class="d">AWS VPC, RDS and CloudFormation</li><li class="d">Cisco CCNA</li>
+      <li class="d">Portfolio on GitHub Pages</li><li class="n">Adding screenshots to every project</li><li class="o">Portfolio on Amazon S3 and CloudFront</li><li class="o">Auto-deploy with GitHub Actions</li>
+    </ul>
+  </section>
+
+  <section id="contact"><p class="p">./contact.sh</p><h2>Contact</h2>
+    <p class="lead">I am available for IT support, service desk, desktop support and End Device Services roles on the Gold Coast and in Brisbane. I bring a people-first approach, clear communication and practical troubleshooting skills to help customers solve problems and get lasting value from technology.</p>
+    <p class="lead">Email: <a href="mailto:kmgaurityagi@gmail.com">kmgaurityagi@gmail.com</a><br>Resume: <a href="Kim-Tyagi-Resume-2026.pdf">Kim-Tyagi-Resume-2026.pdf</a></p>
+    <div class="btns"><a class="btn m" href="mailto:kmgaurityagi@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/km-gauri-tyagi-808407353">LinkedIn</a><a class="btn" href="Kim-Tyagi-Resume-2026.pdf">Download my resume</a></div>
+  </section>
+</main>
+<footer><div class="w">Kim Tyagi | Diploma of Information Technology, TAFE Queensland | Gold Coast, QLD</div></footer>
+<script>
+document.querySelectorAll('.f button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.f button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  var f=b.dataset.f;document.querySelectorAll('.proj').forEach(function(p){p.hidden=!(f==='all'||p.dataset.c===f)});
+});});
+</script>
+<script>
+(function(){
+var c=document.getElementById('bg'),x=c.getContext('2d'),W,H,N=[],B=[],rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function size(){var d=window.devicePixelRatio||1,i,j,bits;W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+ var n=Math.min(90,Math.round(W*H/16000));N=[];for(i=0;i<n;i++)N.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35});
+ var m=Math.round(W/90);B=[];for(i=0;i<m;i++){bits=[];for(j=0;j<9;j++)bits.push(Math.random()<.5?'0':'1');B.push({x:Math.random()*W,y:Math.random()*H,s:.25+Math.random()*.45,b:bits});}
+ draw(true);}
+function draw(once){x.clearRect(0,0,W,H);var i,j,a,b,dx,dy,d;
+ x.font='12px ui-monospace,Consolas,monospace';
+ for(i=0;i<B.length;i++){b=B[i];for(j=0;j<b.b.length;j++){x.fillStyle='rgba(79,209,191,'+(.05+.14*j/b.b.length)+')';x.fillText(b.b[j],b.x,b.y+j*14);}
+  if(!rm){b.y-=b.s;if(b.y<-140)b.y=H+10;}}
+ for(i=0;i<N.length;i++){a=N[i];
+  for(j=i+1;j<N.length;j++){b=N[j];dx=a.x-b.x;dy=a.y-b.y;d=Math.sqrt(dx*dx+dy*dy);
+   if(d<130){x.strokeStyle='rgba(111,168,255,'+(1-d/130)*.35+')';x.lineWidth=1;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke();}}
+  x.fillStyle='rgba(79,209,191,.8)';x.beginPath();x.arc(a.x,a.y,1.8,0,6.283);x.fill();
+  if(!rm){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;}}
+ if(!rm&&once!==true)requestAnimationFrame(draw);}
+var t;addEventListener('resize',function(){clearTimeout(t);t=setTimeout(size,200);});
+size();if(!rm)requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
